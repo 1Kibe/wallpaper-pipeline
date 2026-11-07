@@ -6,8 +6,14 @@ Coleção de wallpapers (desenhos e paisagens) em WebP, com nome único, mais o 
 
 <!-- galeria:inicio -->
 
-265 wallpapers, mais recentes primeiro. Clica na miniatura pra abrir a imagem inteira.
+271 wallpapers, mais recentes primeiro. Clica na miniatura pra abrir a imagem inteira.
 
+<a href="imagens/fe881e83f224.webp"><img src="previas/fe881e83f224.webp" width="240" alt="fe881e83f224"></a>
+<a href="imagens/edf5eac472ee.webp"><img src="previas/edf5eac472ee.webp" width="240" alt="edf5eac472ee"></a>
+<a href="imagens/110775465d5f.webp"><img src="previas/110775465d5f.webp" width="240" alt="110775465d5f"></a>
+<a href="imagens/8dc327515573.webp"><img src="previas/8dc327515573.webp" width="240" alt="8dc327515573"></a>
+<a href="imagens/81eea8c539be.webp"><img src="previas/81eea8c539be.webp" width="240" alt="81eea8c539be"></a>
+<a href="imagens/bb9edaa34ff4.webp"><img src="previas/bb9edaa34ff4.webp" width="240" alt="bb9edaa34ff4"></a>
 <a href="imagens/16794d4fa28d.webp"><img src="previas/16794d4fa28d.webp" width="240" alt="16794d4fa28d"></a>
 <a href="imagens/af5013a56e8b.webp"><img src="previas/af5013a56e8b.webp" width="240" alt="af5013a56e8b"></a>
 <a href="imagens/67eeff2098b3.webp"><img src="previas/67eeff2098b3.webp" width="240" alt="67eeff2098b3"></a>
