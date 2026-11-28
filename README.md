@@ -6,8 +6,29 @@ Coleção de wallpapers (desenhos e paisagens) em WebP, com nome único, mais o 
 
 <!-- galeria:inicio -->
 
-283 wallpapers, mais recentes primeiro. Clica na miniatura pra abrir a imagem inteira.
+304 wallpapers, mais recentes primeiro. Clica na miniatura pra abrir a imagem inteira.
 
+<a href="imagens/2b8dca0af203.webp"><img src="previas/2b8dca0af203.webp" width="240" alt="2b8dca0af203"></a>
+<a href="imagens/1a7a107b32ed.webp"><img src="previas/1a7a107b32ed.webp" width="240" alt="1a7a107b32ed"></a>
+<a href="imagens/98502025ae9a.webp"><img src="previas/98502025ae9a.webp" width="240" alt="98502025ae9a"></a>
+<a href="imagens/46866559e4f7.webp"><img src="previas/46866559e4f7.webp" width="240" alt="46866559e4f7"></a>
+<a href="imagens/d89460a7f7ae.webp"><img src="previas/d89460a7f7ae.webp" width="240" alt="d89460a7f7ae"></a>
+<a href="imagens/ee20574f40e2.webp"><img src="previas/ee20574f40e2.webp" width="240" alt="ee20574f40e2"></a>
+<a href="imagens/277565d2dec9.webp"><img src="previas/277565d2dec9.webp" width="240" alt="277565d2dec9"></a>
+<a href="imagens/fa94881624a2.webp"><img src="previas/fa94881624a2.webp" width="240" alt="fa94881624a2"></a>
+<a href="imagens/30ea4473ef2b.webp"><img src="previas/30ea4473ef2b.webp" width="240" alt="30ea4473ef2b"></a>
+<a href="imagens/eeace9699b43.webp"><img src="previas/eeace9699b43.webp" width="240" alt="eeace9699b43"></a>
+<a href="imagens/c87db70500c8.webp"><img src="previas/c87db70500c8.webp" width="240" alt="c87db70500c8"></a>
+<a href="imagens/7db2596b36d1.webp"><img src="previas/7db2596b36d1.webp" width="240" alt="7db2596b36d1"></a>
+<a href="imagens/3c6128b5befe.webp"><img src="previas/3c6128b5befe.webp" width="240" alt="3c6128b5befe"></a>
+<a href="imagens/2f10676c2f35.webp"><img src="previas/2f10676c2f35.webp" width="240" alt="2f10676c2f35"></a>
+<a href="imagens/35afec568f02.webp"><img src="previas/35afec568f02.webp" width="240" alt="35afec568f02"></a>
+<a href="imagens/afeacc0aa030.webp"><img src="previas/afeacc0aa030.webp" width="240" alt="afeacc0aa030"></a>
+<a href="imagens/c30861b2594e.webp"><img src="previas/c30861b2594e.webp" width="240" alt="c30861b2594e"></a>
+<a href="imagens/1832e396981e.webp"><img src="previas/1832e396981e.webp" width="240" alt="1832e396981e"></a>
+<a href="imagens/cf15a5a2b725.webp"><img src="previas/cf15a5a2b725.webp" width="240" alt="cf15a5a2b725"></a>
+<a href="imagens/b4056213f895.webp"><img src="previas/b4056213f895.webp" width="240" alt="b4056213f895"></a>
+<a href="imagens/0cf4e13ceb78.webp"><img src="previas/0cf4e13ceb78.webp" width="240" alt="0cf4e13ceb78"></a>
 <a href="imagens/0f8fd26ca831.webp"><img src="previas/0f8fd26ca831.webp" width="240" alt="0f8fd26ca831"></a>
 <a href="imagens/623ba2a58a2e.webp"><img src="previas/623ba2a58a2e.webp" width="240" alt="623ba2a58a2e"></a>
 <a href="imagens/bb3576736b39.webp"><img src="previas/bb3576736b39.webp" width="240" alt="bb3576736b39"></a>
