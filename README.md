@@ -6,8 +6,9 @@ Coleção de wallpapers (desenhos e paisagens) em WebP, com nome único, mais o 
 
 <!-- galeria:inicio -->
 
-304 wallpapers, mais recentes primeiro. Clica na miniatura pra abrir a imagem inteira.
+305 wallpapers, mais recentes primeiro. Clica na miniatura pra abrir a imagem inteira.
 
+<a href="imagens/7736e9ee5659.webp"><img src="previas/7736e9ee5659.webp" width="240" alt="7736e9ee5659"></a>
 <a href="imagens/2b8dca0af203.webp"><img src="previas/2b8dca0af203.webp" width="240" alt="2b8dca0af203"></a>
 <a href="imagens/1a7a107b32ed.webp"><img src="previas/1a7a107b32ed.webp" width="240" alt="1a7a107b32ed"></a>
 <a href="imagens/98502025ae9a.webp"><img src="previas/98502025ae9a.webp" width="240" alt="98502025ae9a"></a>
